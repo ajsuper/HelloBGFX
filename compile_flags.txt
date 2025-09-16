@@ -1,0 +1,2 @@
+-I../bgfx/include/
+-I../bx/include/

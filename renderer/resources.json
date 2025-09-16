@@ -1,0 +1,14 @@
+{
+    "uniforms": [
+    ],
+    "shaders": [
+        {"shaderID": 1, "path": "./shadersLocal/fs_quad.bin"},
+        {"shaderID": 2, "path": "./shadersLocal/post.bin"}
+    ],
+    "textures": [
+        {"texID": 1, "name": "colorTexture", "format": "RGBA32_FLOAT", "resX": 1000, "resY": 1000, "resizable": true, "origin": "CreateNew"}
+    ],
+    "framebuffers": [
+        {"fboID": 1, "textureIDs": [1]}
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "renderer": [
+        {
+            "shaderID": 1,
+            "frameBufferInputIDs": [],
+            "frameBufferOutputID": 1,
+            "uniformInputNames": []
+        },
+        {
+            "shaderID": 2,
+            "frameBufferInputIDs": [1],
+            "frameBufferOutputID": -1,
+            "uniformInputNames": []
+        }
+    ]
+}
